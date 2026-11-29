@@ -1,0 +1,25 @@
+# Keep the build context small and reproducible: generated outputs are rebuilt
+# in the container (cold-start demo) or baked with --build-arg PRETRAIN=true.
+.git/
+.gitignore
+.venv/
+venv/
+env/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+mlruns/
+mlflow.db
+artifacts/
+data/
+*.pt
+*.pth
+*.ckpt
+*.log
+.streamlit/secrets.toml
+Dockerfile
+.dockerignore

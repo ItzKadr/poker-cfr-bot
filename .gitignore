@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Experiment tracking & generated outputs
+mlruns/
+mlflow.db
+artifacts/
+data/
+*.pt
+*.pth
+*.ckpt
+
+# Local config / OS noise
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+*.log
